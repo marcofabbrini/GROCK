@@ -1,27 +1,27 @@
 {
-  "aggiornato": "2026-12-05T01:52+01:00",
+  "aggiornato": "2026-12-05T09:32+01:00",
   "impianti_online": true,
   "impianti": [
     {
       "id": "casa_mg",
       "nome": "CASA M&G (secondo e terzo piano)",
-      "batteria_percento": 25.0,
+      "batteria_percento": 23.0,
       "potenza_ora_kw": {
-        "produzione_fotovoltaico": 0.0,
-        "consumo_casa": 0.5,
+        "produzione_fotovoltaico": 2.2,
+        "consumo_casa": 1.9,
         "rete": 0.0,
-        "batteria": -0.4
+        "batteria": 0.2
       },
       "energia_oggi_kwh": {
-        "produzione": 0.0,
-        "consumo": 0.8,
+        "produzione": 2.0,
+        "consumo": 4.5,
         "immessa_in_rete": 0.0,
-        "prelevata_dalla_rete": 0.0,
-        "batteria_caricata": 0.0,
-        "batteria_scaricata": 0.8
+        "prelevata_dalla_rete": 0.3,
+        "batteria_caricata": 1.2,
+        "batteria_scaricata": 3.3
       },
       "produzione_ieri_kwh": 20.3,
-      "produzione_mese_kwh": 81.5
+      "produzione_mese_kwh": 83.6
     },
     {
       "id": "casa_22",
@@ -29,41 +29,41 @@
       "batteria_percento": 82.0,
       "potenza_ora_kw": {
         "produzione_fotovoltaico": 0.0,
-        "consumo_casa": 0.1,
-        "rete": 0.0,
-        "batteria": -0.1
+        "consumo_casa": 0.2,
+        "rete": 0.2,
+        "batteria": 0.5
       },
       "energia_oggi_kwh": {
-        "produzione": 0.0,
-        "consumo": 0.2,
-        "immessa_in_rete": 0.0,
-        "prelevata_dalla_rete": 0.1,
-        "batteria_caricata": 0.0,
-        "batteria_scaricata": 0.1
+        "produzione": 0.9,
+        "consumo": 0.9,
+        "immessa_in_rete": 0.1,
+        "prelevata_dalla_rete": 0.3,
+        "batteria_caricata": 0.4,
+        "batteria_scaricata": 0.4
       },
       "produzione_ieri_kwh": 0.0,
-      "produzione_mese_kwh": 0.0
+      "produzione_mese_kwh": 0.9
     }
   ],
   "casa": {
-    "luci_accese_escluso_laboratorio": 0,
+    "luci_accese_escluso_laboratorio": 3,
     "gas": {
       "unita": "m3",
       "riscaldamento": {
-        "oggi": 0.1,
-        "mese": 24.4,
-        "contatore_totale": 6.3
+        "oggi": 2.2,
+        "mese": 26.5,
+        "contatore_totale": 2.8
       },
       "acs": {
-        "oggi": 0.0,
-        "mese": 4.7,
-        "contatore_totale": 1.2
+        "oggi": 0.1,
+        "mese": 4.8,
+        "contatore_totale": 0.1
       },
       "totale": {
-        "oggi": 0.1,
-        "mese": 29.1
+        "oggi": 2.3,
+        "mese": 31.3
       }
     },
-    "letto_alle_utc": "2026-12-05T00:50:00Z"
+    "letto_alle_utc": "2026-12-05T08:30:00Z"
   }
 }
