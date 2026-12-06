@@ -1,69 +1,69 @@
 {
-  "aggiornato": "2026-12-06T05:03+01:00",
+  "aggiornato": "2026-12-06T14:13+01:00",
   "impianti_online": true,
   "impianti": [
     {
       "id": "casa_mg",
       "nome": "CASA M&G (secondo e terzo piano)",
-      "batteria_percento": 16.0,
+      "batteria_percento": 27.0,
       "potenza_ora_kw": {
-        "produzione_fotovoltaico": 0.0,
-        "consumo_casa": 0.2,
-        "rete": 0.2,
-        "batteria": 0.0
+        "produzione_fotovoltaico": 2.5,
+        "consumo_casa": 0.4,
+        "rete": -0.0,
+        "batteria": 2.1
       },
       "energia_oggi_kwh": {
-        "produzione": 0.0,
-        "consumo": 2.1,
-        "immessa_in_rete": 0.0,
-        "prelevata_dalla_rete": 2.1,
-        "batteria_caricata": 0.0,
-        "batteria_scaricata": 0.1
+        "produzione": 16.8,
+        "consumo": 15.7,
+        "immessa_in_rete": 0.1,
+        "prelevata_dalla_rete": 3.6,
+        "batteria_caricata": 4.9,
+        "batteria_scaricata": 0.8
       },
       "produzione_ieri_kwh": 19.4,
-      "produzione_mese_kwh": 101.0
+      "produzione_mese_kwh": 117.8
     },
     {
       "id": "casa_22",
       "nome": "CASA 22 (primo piano)",
-      "batteria_percento": 78.0,
+      "batteria_percento": 100.0,
       "potenza_ora_kw": {
         "produzione_fotovoltaico": 0.0,
-        "consumo_casa": 0.1,
-        "rete": 0.1,
+        "consumo_casa": 0.0,
+        "rete": -1.6,
         "batteria": 0.0
       },
       "energia_oggi_kwh": {
-        "produzione": 0.0,
-        "consumo": 0.4,
-        "immessa_in_rete": 0.1,
-        "prelevata_dalla_rete": 0.2,
-        "batteria_caricata": 0.0,
-        "batteria_scaricata": 0.3
+        "produzione": 9.1,
+        "consumo": 1.3,
+        "immessa_in_rete": 4.5,
+        "prelevata_dalla_rete": 0.3,
+        "batteria_caricata": 3.7,
+        "batteria_scaricata": 0.6
       },
       "produzione_ieri_kwh": 0.0,
-      "produzione_mese_kwh": 0.0
+      "produzione_mese_kwh": 9.1
     }
   ],
   "casa": {
-    "luci_accese_escluso_laboratorio": 0,
+    "luci_accese_escluso_laboratorio": 1,
     "gas": {
       "unita": "m3",
       "riscaldamento": {
-        "oggi": 1.3,
-        "mese": 30.3,
-        "contatore_totale": 1.3
+        "oggi": 3.6,
+        "mese": 32.6,
+        "contatore_totale": 3.6
       },
       "acs": {
-        "oggi": 0.0,
-        "mese": 5.8,
-        "contatore_totale": 0.0
+        "oggi": 1.1,
+        "mese": 6.9,
+        "contatore_totale": 1.1
       },
       "totale": {
-        "oggi": 1.3,
-        "mese": 36.1
+        "oggi": 4.7,
+        "mese": 39.5
       }
     },
-    "letto_alle_utc": "2026-12-06T04:00:00Z"
+    "letto_alle_utc": "2026-12-06T13:10:00Z"
   }
 }
