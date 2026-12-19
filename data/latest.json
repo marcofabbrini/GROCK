@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-19T02:20+01:00",
+  "aggiornato": "2026-12-19T07:28+01:00",
   "impianti_online": true,
   "impianti": [
     {
@@ -8,17 +8,17 @@
       "batteria_percento": 20.0,
       "potenza_ora_kw": {
         "produzione_fotovoltaico": 0.0,
-        "consumo_casa": 0.4,
-        "rete": 0.4,
+        "consumo_casa": 0.3,
+        "rete": 0.3,
         "batteria": 0.0
       },
       "energia_oggi_kwh": {
         "produzione": 0.0,
-        "consumo": 1.2,
+        "consumo": 3.4,
         "immessa_in_rete": 0.0,
-        "prelevata_dalla_rete": 1.2,
+        "prelevata_dalla_rete": 3.3,
         "batteria_caricata": 0.0,
-        "batteria_scaricata": 0.1
+        "batteria_scaricata": 0.3
       },
       "produzione_ieri_kwh": 5.4,
       "produzione_mese_kwh": 305.6
@@ -26,20 +26,20 @@
     {
       "id": "casa_22",
       "nome": "CASA 22 (primo piano)",
-      "batteria_percento": 82.0,
+      "batteria_percento": 79.0,
       "potenza_ora_kw": {
         "produzione_fotovoltaico": 0.0,
         "consumo_casa": 0.1,
-        "rete": -0.0,
-        "batteria": -0.0
+        "rete": 0.0,
+        "batteria": -0.1
       },
       "energia_oggi_kwh": {
         "produzione": 0.0,
-        "consumo": 0.2,
+        "consumo": 0.6,
         "immessa_in_rete": 0.1,
-        "prelevata_dalla_rete": 0.1,
+        "prelevata_dalla_rete": 0.3,
         "batteria_caricata": 0.0,
-        "batteria_scaricata": 0.1
+        "batteria_scaricata": 0.3
       },
       "produzione_ieri_kwh": 0.0,
       "produzione_mese_kwh": 0.0
@@ -50,9 +50,9 @@
     "gas": {
       "unita": "m3",
       "riscaldamento": {
-        "oggi": 0.1,
-        "mese": 94.9,
-        "contatore_totale": 0.1
+        "oggi": 1.4,
+        "mese": 96.2,
+        "contatore_totale": 1.4
       },
       "acs": {
         "oggi": 0.0,
@@ -60,10 +60,10 @@
         "contatore_totale": 0.1
       },
       "totale": {
-        "oggi": 0.1,
-        "mese": 116.2
+        "oggi": 1.4,
+        "mese": 117.5
       }
     },
-    "letto_alle_utc": "2026-12-19T01:20:00Z"
+    "letto_alle_utc": "2026-12-19T06:25:00Z"
   }
 }
