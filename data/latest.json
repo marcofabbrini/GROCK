@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-26T16:12+01:00",
+  "aggiornato": "2026-12-26T20:24+01:00",
   "impianti_online": true,
   "impianti": [
     {
@@ -7,63 +7,63 @@
       "nome": "CASA M&G (secondo e terzo piano)",
       "batteria_percento": 20.0,
       "potenza_ora_kw": {
-        "produzione_fotovoltaico": 0.1,
-        "consumo_casa": 3.3,
-        "rete": 3.1,
+        "produzione_fotovoltaico": 0.0,
+        "consumo_casa": 0.6,
+        "rete": 0.6,
         "batteria": 0.0
       },
       "energia_oggi_kwh": {
         "produzione": 17.9,
-        "consumo": 21.7,
+        "consumo": 34.0,
         "immessa_in_rete": 0.1,
-        "prelevata_dalla_rete": 5.2,
+        "prelevata_dalla_rete": 17.5,
         "batteria_caricata": 4.9,
-        "batteria_scaricata": 4.8
+        "batteria_scaricata": 5.0
       },
       "produzione_ieri_kwh": 14.7,
-      "produzione_mese_kwh": 406.6
+      "produzione_mese_kwh": 406.7
     },
     {
       "id": "casa_22",
       "nome": "CASA 22 (primo piano)",
-      "batteria_percento": 100.0,
+      "batteria_percento": 97.0,
       "potenza_ora_kw": {
-        "produzione_fotovoltaico": 0.1,
+        "produzione_fotovoltaico": 0.0,
         "consumo_casa": 0.1,
-        "rete": 0.1,
-        "batteria": 0.0
+        "rete": 0.0,
+        "batteria": -0.1
       },
       "energia_oggi_kwh": {
         "produzione": 9.7,
-        "consumo": 1.2,
-        "immessa_in_rete": 7.3,
-        "prelevata_dalla_rete": 0.3,
+        "consumo": 1.5,
+        "immessa_in_rete": 7.4,
+        "prelevata_dalla_rete": 0.4,
         "batteria_caricata": 1.9,
-        "batteria_scaricata": 0.5
+        "batteria_scaricata": 0.7
       },
       "produzione_ieri_kwh": 0.0,
       "produzione_mese_kwh": 9.7
     }
   ],
   "casa": {
-    "luci_accese_escluso_laboratorio": 0,
+    "luci_accese_escluso_laboratorio": 2,
     "gas": {
       "unita": "m3",
       "riscaldamento": {
-        "oggi": 3.4,
-        "mese": 127.9,
-        "contatore_totale": 3.4
+        "oggi": 4.0,
+        "mese": 128.5,
+        "contatore_totale": 4.0
       },
       "acs": {
-        "oggi": 0.5,
-        "mese": 32.4,
-        "contatore_totale": 0.5
+        "oggi": 0.9,
+        "mese": 32.8,
+        "contatore_totale": 0.9
       },
       "totale": {
-        "oggi": 3.9,
-        "mese": 160.3
+        "oggi": 4.9,
+        "mese": 161.3
       }
     },
-    "letto_alle_utc": "2026-12-26T15:10:00Z"
+    "letto_alle_utc": "2026-12-26T19:20:00Z"
   }
 }
